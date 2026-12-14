@@ -1,5 +1,5 @@
 context:
-  version: "0.3.0"
+  version: "0.3.1"
 
 package:
   name: spaday-vaadin
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday-vaadin/spaday_vaadin-${{ version }}.tar.gz
-  sha256: 0289aead868b4910536b208dafecf3f71f952f8ad06df76e03596d52fdbe664b
+  sha256: 1fe26823037690b5a9b74dfbecbf3fd2512e68b13cef4ff733a5644087766eb1
 
 build:
   number: 0
